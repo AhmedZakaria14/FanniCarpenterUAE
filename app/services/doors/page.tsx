@@ -7,6 +7,7 @@ import { CheckCircle2, PhoneCall } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://fannicarpenteruae.com/services/doors' },
   title: 'تركيب وصيانة الأبواب الخشبية في دبي والشارقة وعجمان | نجار الامارات',
   description: 'خدمات تفصيل وتركيب وصيانة الأبواب الخشبية بأعلى جودة. نجار أبواب ممتاز في دبي، الشارقة، وعجمان. تغيير أقفال، إصلاح أبواب، وتفصيل أبواب حديثة.',
 };
@@ -141,6 +142,15 @@ export default function DoorsServicePage() {
             </div>
           </div>
         </section>
+      <section dir="rtl" className="mx-auto max-w-4xl px-5 py-8 text-right">
+          <h2 className="mb-3 text-xl font-bold">ما المعلومات المطلوبة لتقدير التكلفة؟</h2>
+          <p className="leading-8">اذكر الإمارة وعدد الأبواب ومقاس الفتحات، وأرسل صورة للحلق والمفصلات. حدّد إن كان المطلوب ضبط باب قائم أم توريد باب جديد وتركيبه.</p>
+          <nav aria-label="خدمات مرتبطة" className="mt-4 flex flex-wrap gap-4">
+            <a className="underline underline-offset-4" href="/services/kitchens">تفصيل المطابخ الخشبية</a>
+            <a className="underline underline-offset-4" href="/services/pergolas">تركيب البرجولات الخشبية</a>
+          </nav>
+        </section>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://fannicarpenteruae.com/"},{"@type":"ListItem","position":2,"name":"تركيب وصيانة الأبواب الخشبية","item":"https://fannicarpenteruae.com/services/doors"}]},{"@type":"Service","name":"تركيب وصيانة الأبواب الخشبية","url":"https://fannicarpenteruae.com/services/doors","areaServed":["دبي","الشارقة","عجمان"]}]}) }} />
       </main>
       <Footer />
       <FloatingWhatsApp />

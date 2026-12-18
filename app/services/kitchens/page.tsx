@@ -7,6 +7,7 @@ import { CheckCircle2, PhoneCall } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://fannicarpenteruae.com/services/kitchens' },
   title: 'تفصيل وتركيب المطابخ الخشبية المودرن في دبي والشارقة | نجار الامارات',
   description: 'أفضل ورشة نجارة لتفصيل المطابخ الخشبية المودرن والكلاسيك في الإمارات. نجار مطابخ محترف لتصميم وتركيب دواليب المطبخ بأجود أنواع الخشب في دبي والشارقة وعجمان.',
 };
@@ -141,6 +142,15 @@ export default function KitchensServicePage() {
             </div>
           </div>
         </section>
+      <section dir="rtl" className="mx-auto max-w-4xl px-5 py-8 text-right">
+          <h2 className="mb-3 text-xl font-bold">ما المعلومات المطلوبة لتقدير التكلفة؟</h2>
+          <p className="leading-8">أرفق أطوال الجدران ومواقع الحوض والأجهزة. عند مقارنة الأسعار، راجع خامة الوحدات والواجهات والمفصلات، وهل يشمل العرض فك المطبخ القديم.</p>
+          <nav aria-label="خدمات مرتبطة" className="mt-4 flex flex-wrap gap-4">
+            <a className="underline underline-offset-4" href="/services/pergolas">تركيب البرجولات الخشبية</a>
+            <a className="underline underline-offset-4" href="/services/wardrobes">تفصيل الخزائن وغرف النوم</a>
+          </nav>
+        </section>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://fannicarpenteruae.com/"},{"@type":"ListItem","position":2,"name":"تفصيل المطابخ الخشبية","item":"https://fannicarpenteruae.com/services/kitchens"}]},{"@type":"Service","name":"تفصيل المطابخ الخشبية","url":"https://fannicarpenteruae.com/services/kitchens","areaServed":["دبي","الشارقة","عجمان"]}]}) }} />
       </main>
       <Footer />
       <FloatingWhatsApp />
